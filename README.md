@@ -1,40 +1,48 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=640&lines=%3E+Hi%2C+I'm+Shamir.;%3E+Full-stack+developer;%3E+Fascinated+by+science+%26+technology;%3E+Curious+by+default%2C+always+learning" alt="typing" />
-
-</div>
-
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9c&height=100&section=header&text=stats&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=fadeIn" alt="stats" />
-
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=shezitt&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" height="165" alt="github stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=shezitt&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="165" alt="top languages" />
+  <img src="assets/boot.svg" width="100%" alt="A retro computer boot screen. GNU GRUB boots 'Shamir OS 26.12 (curious edition)', a memory test passes, and it detects interests: math, ML, competitive programming and science. The name SHAMIR appears in large blue-to-pink pixel letters. Then: robotics-ai mounted, inkwell started, oido starting (work in progress), and a shamir@umss:~$ prompt." />
 </p>
 
+## `$ ls ~/projects`
+
+### 🤖 Robotics AI · `now`
+
+Teaching robots to learn from data: machine learning for real-world robots. This is what I'm working on right now, day to day.
+
+<sub>🧠 machine learning · 🦾 robotics</sub>
+
+### 📷 [PoseCam](https://github.com/Shezitt/PoseCam) · `robot learning`
+
+Turns any ARCore Android phone into a data recorder for robot learning: synchronized RGB video, 6-DoF camera poses and IMU at 30 fps.
+
+<sub>📱 Kotlin · 🧭 ARCore · 🤖 imitation learning</sub>
+
+### 📝 [inkwell](https://github.com/Shezitt/inkwell) · `featured`
+
+A fast, native notes app with tabs, nested folders and crash-proof autosave.
+
+<sub>⚙️ C++20 · 🖼️ Qt 6</sub>
+
+### 🎙️ [oido](https://github.com/Shezitt/oido) · `in progress`
+
+Turns WhatsApp voice notes into a readable transcript and summary, fully offline.
+
+<sub>🐍 Python · 🗣️ faster-whisper · 🦙 Ollama</sub>
+
+## `$ ls ~/umss`
+
+🎓 **University projects**: things I've built for my courses at UMSS.
+
+| repo | what | stack |
+| --- | --- | --- |
+| [simulador-almacen](https://github.com/Shezitt/simulador-almacen) | Warehouse-robot collision simulator: A*, AABB/SAT, cell reservation, deadlocks | `JavaScript` |
+| [kinetiq](https://github.com/Shezitt/kinetiq-backend) | Kinematics simulation platform (team project) | `Python` `FastAPI` `Manim` |
+| [polysense](https://github.com/Shezitt/polysense) | Vehicle detection system with an IoT node and offline Spanish voice commands | `YOLOv8` `ESP32` `Laravel` |
+| [TBD](https://github.com/Shezitt/TBD) | Recycling & rewards platform: database design, triggers, stored procedures | `MySQL` `PHP` |
+| [iot-arqui2-p2](https://github.com/Shezitt/iot-arqui2-p2) | ESP32 node publishing temperatures and GPS position over MQTT | `C++` `ESP32` `MQTT` |
+| [uni-forum-backend](https://github.com/Shezitt/uni-forum-backend) | University forum REST API with JWT auth | `JavaScript` `Docker` |
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shezitt&theme=tokyonight&hide_border=true" height="165" alt="streak" />
+  <a href="https://www.linkedin.com/in/shezitt/">LinkedIn</a> · <a href="https://github.com/Shezitt/blog">Blog</a>
 </p>
 
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9c&height=100&section=header&text=activity&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=fadeIn" alt="activity" />
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shezitt/shezitt/output/github-snake-dark.svg" alt="contribution snake" />
-</p>
-
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9c&height=100&section=header&text=connect&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=fadeIn" alt="connect" />
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shezitt/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shezitt&label=Profile+views&color=00FF9C&style=flat-square" alt="profile views" />
-</p>
+<img src="assets/statusbar.svg" width="100%" alt="" />
